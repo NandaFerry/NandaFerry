@@ -18,8 +18,6 @@ Trabalho com desenvolvimento full stack e gosto muito de criar integrações ent
 - 🌿 Curtir a natureza e a família
 - 🐱 Ficar com meus pets 🐶
 
-### 🚀 Vamos nos conectar!
-
-<a href="https://www.linkedin.com/in/fernanda-ferry">
-  <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="32" />
+<a href="https://www.linkedin.com/in/fernanda-ferry" >
+  <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="20" /> 
 </a>
